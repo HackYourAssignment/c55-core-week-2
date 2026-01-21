@@ -20,14 +20,6 @@ function showMessage(message, type) {
   modal.classList.remove('hidden');
 }
 
-function errorMessage(message) {
-  showMessage(message, 'error');
-}
-
-function successMessage(message) {
-  showMessage(message, 'success');
-}
-
 function hideModal() {
   const modal = document.getElementById('modal');
   modal.classList.add('hidden');
@@ -78,4 +70,4 @@ function setupEventListeners() {
 
 setupEventListeners();
 
-export { errorMessage, successMessage };
+export { showMessage };
