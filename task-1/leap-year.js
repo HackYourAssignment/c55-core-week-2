@@ -6,7 +6,7 @@ const prompt = promptSync();
 // Guidance:
 let year = prompt("Enter a year: ");
 year = Number(year);
-if (isNaN(year) || year < 1 || year > 9999) {
+if (Number.isNaN(year) || year < 1 || year > 9999) {
     console.log("Invalid year!");
 } else {
     let isLeap = 
