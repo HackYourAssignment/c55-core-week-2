@@ -19,13 +19,12 @@ function showMessage(message, type) {
 
   modal.classList.remove('hidden');
 }
-
 function errorMessage(message) {
-  showMessage(message, 'error');
+  showMessage(message, "error");
 }
 
 function successMessage(message) {
-  showMessage(message, 'success');
+  showMessage(message, "success");
 }
 
 function hideModal() {
@@ -78,4 +77,5 @@ function setupEventListeners() {
 
 setupEventListeners();
 
-export { errorMessage, successMessage };
+export { showMessage };
+
