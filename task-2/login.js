@@ -3,13 +3,6 @@ import { showMessage } from './app.js';
 
 let incorrectAttempts = 0;
 
-function errorMessage(message) {
-  showMessage(message, "error");
-}
-
-function successMessage(message) {
-  showMessage(message, "success");
-}
 
 function onLogin(username, password) {
     if (incorrectAttempts >= 4) {
