@@ -78,4 +78,4 @@ function setupEventListeners() {
 setupEventListeners();
 
 export { showMessage };
-export { errorMessage, successMessage };
+
