@@ -1,5 +1,7 @@
 // Do not change the line below
 import { showMessage } from './app.js';
+import { successMessage, errorMessage } from './app.js';
+
 
 let incorrectAttempts = 0;
 
