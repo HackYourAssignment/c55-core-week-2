@@ -18,7 +18,6 @@ function onLogin(username, password) {
   if (isValid) {
     successMessage("Logged in successfully");
     incorrectAttempts = 0;
-    incorrectAttempts = 0;
   } else {
     incorrectAttempts += 1;
 
